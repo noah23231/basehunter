@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "basehunter",
+	"version": "${version}",
+	"name": "BaseHunter",
+	"description": "Client utility: base finding, storage ESP, mace and spear assists. Right Shift opens the GUI.",
+	"authors": ["you"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.basehunter.BaseHunterClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
